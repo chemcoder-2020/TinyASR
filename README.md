@@ -7,6 +7,9 @@ GitHub cannot clone an HF repo directly, so the files were downloaded from HF an
 - **Runtime code:** [github.com/dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) (Rust / C API / WebAssembly — ships the same `models/` packs). Live demo: https://dkaraush.github.io/tinyasr/web/ · Benchmarks: https://dkaraush.github.io/tinyasr/benchmark.html (also `benchmark.svg` in this repo).
 - **License:** Apache 2.0 (see `LICENSE`).
 
+
+> **LFS budget note (2026-12-30):** The 41 `models/*` packs are committed as LFS pointers in this repo but were **not uploaded** — the account's GitHub LFS budget is exhausted (Piper 1.43 GB + Paradee mirrors). Local copies are intact in `~/repos/TinyASR/models/`. Until the budget resets/raises: fetch any pack directly from HF, e.g. `hf download TelegramMessenger/TinyASR models/en-ru-uk.tzf.gz --local-dir .` — or run `git lfs push origin main` after the budget is restored to upload the committed pointers.
+
 ## Clone this mirror
 
 ```bash
